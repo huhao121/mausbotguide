@@ -62,6 +62,8 @@ export default defineConfig({
 			lastUpdated: true,
 			head: [
 				{ tag: 'meta', attrs: { name: 'x-build', content: buildId } },
+				{ tag: 'script', attrs: { async: true, src: 'https://www.googletagmanager.com/gtag/js?id=G-T95GXNZWSS' } },
+				{ tag: 'script', content: "window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-T95GXNZWSS');" },
 				{ tag: 'link', attrs: { rel: 'icon', href: '/favicon.ico', sizes: '32x32' } },
 				{ tag: 'link', attrs: { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' } },
 				{ tag: 'meta', attrs: { property: 'og:image', content: 'https://mausbotguide.com/og.jpg' } },
